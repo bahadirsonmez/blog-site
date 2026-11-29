@@ -42,6 +42,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How copy-on-write works for Swift arrays
 - [x] How SwiftUI knows what to redraw
 - [x] How an iOS app goes from launch to background
+- [x] How DHCP gives your device an address
 
 ## Log
 
@@ -87,3 +88,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-11-26 | how-swift-arrays-copy-on-write | published |
 | 2026-11-27 | how-swiftui-knows-what-to-redraw | published |
 | 2026-11-28 | how-ios-app-lifecycle-works | published |
+| 2026-11-29 | how-dhcp-gives-an-address | published |
