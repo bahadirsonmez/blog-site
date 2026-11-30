@@ -43,6 +43,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How SwiftUI knows what to redraw
 - [x] How an iOS app goes from launch to background
 - [x] How DHCP gives your device an address
+- [x] How a certificate chain of trust works
 
 ## Log
 
@@ -89,3 +90,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-11-27 | how-swiftui-knows-what-to-redraw | published |
 | 2026-11-28 | how-ios-app-lifecycle-works | published |
 | 2026-11-29 | how-dhcp-gives-an-address | published |
+| 2026-11-30 | how-a-certificate-chain-builds-trust | published |
