@@ -44,6 +44,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How an iOS app goes from launch to background
 - [x] How DHCP gives your device an address
 - [x] How a certificate chain of trust works
+- [x] How NAT lets many devices share one public address
 
 ## Log
 
@@ -91,3 +92,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-11-28 | how-ios-app-lifecycle-works | published |
 | 2026-11-29 | how-dhcp-gives-an-address | published |
 | 2026-11-30 | how-a-certificate-chain-builds-trust | published |
+| 2026-12-01 | how-nat-shares-one-address | published |
