@@ -45,6 +45,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How DHCP gives your device an address
 - [x] How a certificate chain of trust works
 - [x] How NAT lets many devices share one public address
+- [x] How TOTP codes are made from a shared secret and the clock
 
 ## Log
 
@@ -93,3 +94,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-11-29 | how-dhcp-gives-an-address | published |
 | 2026-11-30 | how-a-certificate-chain-builds-trust | published |
 | 2026-12-01 | how-nat-shares-one-address | published |
+| 2026-12-02 | how-totp-codes-work | published |
