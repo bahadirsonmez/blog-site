@@ -48,6 +48,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How TOTP codes are made from a shared secret and the clock
 - [x] How an ETag lets a browser skip a download
 - [x] How HTTP/2 sends many requests over one connection
+- [x] How an HTTP redirect works (3xx and the Location header)
 
 ## Log
 
@@ -99,3 +100,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-02 | how-totp-codes-work | published |
 | 2026-12-03 | how-an-etag-skips-a-download | published |
 | 2026-12-04 | how-http2-sends-many-requests | published |
+| 2026-12-05 | how-http-redirects-work | published |
