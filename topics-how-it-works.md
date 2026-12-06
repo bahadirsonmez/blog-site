@@ -49,6 +49,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How an ETag lets a browser skip a download
 - [x] How HTTP/2 sends many requests over one connection
 - [x] How an HTTP redirect works (3xx and the Location header)
+- [x] How gzip shrinks repeated text (DEFLATE: LZ77 and Huffman)
 
 ## Log
 
@@ -101,3 +102,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-03 | how-an-etag-skips-a-download | published |
 | 2026-12-04 | how-http2-sends-many-requests | published |
 | 2026-12-05 | how-http-redirects-work | published |
+| 2026-12-06 | how-gzip-shrinks-repeated-text | published |
