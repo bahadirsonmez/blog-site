@@ -51,6 +51,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How an HTTP redirect works (3xx and the Location header)
 - [x] How gzip shrinks repeated text (DEFLATE: LZ77 and Huffman)
 - [x] How Base64 turns bytes into text
+- [x] How SMTP delivers an e-mail (MX lookup and a short command dialogue)
 
 ## Log
 
@@ -105,3 +106,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-05 | how-http-redirects-work | published |
 | 2026-12-06 | how-gzip-shrinks-repeated-text | published |
 | 2026-12-07 | how-base64-turns-bytes-into-text | published |
+| 2026-12-08 | how-smtp-delivers-email | published |
