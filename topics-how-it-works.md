@@ -55,6 +55,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How virtual memory gives each app its own addresses (page table, MMU, page faults)
 - [x] How a database transaction stays all-or-nothing (SQLite rollback journal, simplified)
 - [x] How an HTTP range request resumes a download (Range, 206, If-Range)
+- [x] How percent-encoding keeps a URL safe
 
 ## Log
 
@@ -113,3 +114,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-09 | how-virtual-memory-works | published |
 | 2026-12-10 | how-a-transaction-stays-atomic | published |
 | 2026-12-11 | how-range-requests-resume-downloads | published |
+| 2026-12-12 | how-percent-encoding-keeps-urls-safe | published |
