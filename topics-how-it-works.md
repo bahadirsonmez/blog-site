@@ -56,6 +56,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How a database transaction stays all-or-nothing (SQLite rollback journal, simplified)
 - [x] How an HTTP range request resumes a download (Range, 206, If-Range)
 - [x] How percent-encoding keeps a URL safe
+- [x] How CIDR prefixes split an address into network and host bits (longest-prefix match)
 
 ## Log
 
@@ -115,3 +116,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-10 | how-a-transaction-stays-atomic | published |
 | 2026-12-11 | how-range-requests-resume-downloads | published |
 | 2026-12-12 | how-percent-encoding-keeps-urls-safe | published |
+| 2026-12-13 | how-cidr-prefixes-split-addresses | published |
