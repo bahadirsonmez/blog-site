@@ -60,6 +60,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How ARP finds a device's hardware address on a local network
 - [x] How HSTS makes a browser use HTTPS only (Strict-Transport-Security, max-age, first-visit weakness)
 - [x] How traceroute finds the routers on a path (TTL and ICMP Time Exceeded, simplified)
+- [x] How NTP keeps a computer's clock in sync (four timestamps, offset and delay, stratum, simplified)
 
 ## Log
 
@@ -123,3 +124,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-14 | how-arp-finds-a-hardware-address | published |
 | 2026-12-15 | how-hsts-forces-https | published |
 | 2026-12-16 | how-traceroute-finds-routers | published |
+| 2026-12-17 | how-ntp-syncs-a-clock | published |
