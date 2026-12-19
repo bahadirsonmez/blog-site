@@ -62,6 +62,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How traceroute finds the routers on a path (TTL and ICMP Time Exceeded, simplified)
 - [x] How NTP keeps a computer's clock in sync (four timestamps, offset and delay, stratum, simplified)
 - [x] How IPv6 shortens an address (RFC 4291 text form, RFC 5952 canonical form, simplified)
+- [x] How UDP sends data without a connection (RFC 768 header and no guarantees, RFC 8085, simplified)
 
 ## Log
 
@@ -127,3 +128,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-16 | how-traceroute-finds-routers | published |
 | 2026-12-17 | how-ntp-syncs-a-clock | published |
 | 2026-12-18 | how-ipv6-shortens-an-address | published |
+| 2026-12-19 | how-udp-sends-datagrams | published |
