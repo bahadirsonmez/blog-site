@@ -64,6 +64,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How IPv6 shortens an address (RFC 4291 text form, RFC 5952 canonical form, simplified)
 - [x] How UDP sends data without a connection (RFC 768 header and no guarantees, RFC 8085, simplified)
 - [x] How a Unix pipe connects two programs (pipe(2), blocking, EOF; simplified)
+- [x] How max-age, no-cache and no-store differ (Cache-Control, RFC 9111 freshness; simplified)
 
 ## Log
 
@@ -131,3 +132,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-18 | how-ipv6-shortens-an-address | published |
 | 2026-12-19 | how-udp-sends-datagrams | published |
 | 2026-12-20 | how-a-unix-pipe-connects-programs | published |
+| 2026-12-21 | how-cache-control-directives-differ | published |
