@@ -65,6 +65,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How UDP sends data without a connection (RFC 768 header and no guarantees, RFC 8085, simplified)
 - [x] How a Unix pipe connects two programs (pipe(2), blocking, EOF; simplified)
 - [x] How max-age, no-cache and no-store differ (Cache-Control, RFC 9111 freshness; simplified)
+- [x] How DNS record types differ (A, AAAA, CNAME, MX, TXT; RFC 1034, RFC 1035, RFC 3596; simplified)
 
 ## Log
 
@@ -133,3 +134,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-19 | how-udp-sends-datagrams | published |
 | 2026-12-20 | how-a-unix-pipe-connects-programs | published |
 | 2026-12-21 | how-cache-control-directives-differ | published |
+| 2026-12-22 | how-dns-record-types-differ | published |
