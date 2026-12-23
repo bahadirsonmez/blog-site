@@ -66,6 +66,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How a Unix pipe connects two programs (pipe(2), blocking, EOF; simplified)
 - [x] How max-age, no-cache and no-store differ (Cache-Control, RFC 9111 freshness; simplified)
 - [x] How DNS record types differ (A, AAAA, CNAME, MX, TXT; RFC 1034, RFC 1035, RFC 3596; simplified)
+- [x] How HTTP status code classes work (1xx-5xx, unknown codes treated as x00; RFC 9110 section 15, simplified)
 
 ## Log
 
@@ -135,3 +136,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-20 | how-a-unix-pipe-connects-programs | published |
 | 2026-12-21 | how-cache-control-directives-differ | published |
 | 2026-12-22 | how-dns-record-types-differ | published |
+| 2026-12-23 | how-http-status-code-classes-work | published |
