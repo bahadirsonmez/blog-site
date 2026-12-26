@@ -69,6 +69,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How HTTP status code classes work (1xx-5xx, unknown codes treated as x00; RFC 9110 section 15, simplified)
 - [x] How a hard link differs from a symbolic link (link(2), unlink(2), symlink(7); simplified, Linux)
 - [x] How an SSH key logs you in (publickey authentication, signature over the session identifier; RFC 4252, simplified)
+- [x] How Unix file permissions work (owner, group, others; r, w, x and octal modes; path_resolution(7), chmod(1); simplified, Linux)
 
 ## Log
 
@@ -141,3 +142,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-23 | how-http-status-code-classes-work | published |
 | 2026-12-24 | how-hard-and-symbolic-links-differ | published |
 | 2026-12-25 | how-ssh-keys-log-you-in | published |
+| 2026-12-26 | how-file-permissions-work | published |
