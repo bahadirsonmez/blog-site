@@ -71,6 +71,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How an SSH key logs you in (publickey authentication, signature over the session identifier; RFC 4252, simplified)
 - [x] How Unix file permissions work (owner, group, others; r, w, x and octal modes; path_resolution(7), chmod(1); simplified, Linux)
 - [x] How Ctrl+C stops a program (Unix signals: SIGINT, SIGTERM, SIGKILL; signal(7); simplified, Linux)
+- [x] How robots.txt tells crawlers what to skip (user-agent groups, longest match; RFC 9309, simplified)
 
 ## Log
 
@@ -145,3 +146,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-25 | how-ssh-keys-log-you-in | published |
 | 2026-12-26 | how-file-permissions-work | published |
 | 2026-12-27 | how-ctrl-c-stops-a-program | published |
+| 2026-12-28 | how-robots-txt-works | published |
