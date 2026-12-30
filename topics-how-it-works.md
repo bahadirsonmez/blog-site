@@ -73,6 +73,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How Ctrl+C stops a program (Unix signals: SIGINT, SIGTERM, SIGKILL; signal(7); simplified, Linux)
 - [x] How robots.txt tells crawlers what to skip (user-agent groups, longest match; RFC 9309, simplified)
 - [x] How a shell finds the command you type (PATH search, built-ins, exit status 127 and 126; POSIX, Bash, simplified)
+- [x] How cron decides when to run a job (five time fields, day-of-month OR day-of-week; POSIX crontab, cronie, simplified)
 
 ## Log
 
@@ -149,3 +150,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-27 | how-ctrl-c-stops-a-program | published |
 | 2026-12-28 | how-robots-txt-works | published |
 | 2026-12-29 | how-a-shell-finds-a-command | published |
+| 2026-12-30 | how-cron-runs-a-job | published |
