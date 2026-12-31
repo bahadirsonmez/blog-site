@@ -74,6 +74,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How robots.txt tells crawlers what to skip (user-agent groups, longest match; RFC 9309, simplified)
 - [x] How a shell finds the command you type (PATH search, built-ins, exit status 127 and 126; POSIX, Bash, simplified)
 - [x] How cron decides when to run a job (five time fields, day-of-month OR day-of-week; POSIX crontab, cronie, simplified)
+- [x] How environment variables reach a program (export, copy on fork, execve envp; simplified, Linux)
 
 ## Log
 
@@ -151,3 +152,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-28 | how-robots-txt-works | published |
 | 2026-12-29 | how-a-shell-finds-a-command | published |
 | 2026-12-30 | how-cron-runs-a-job | published |
+| 2026-12-31 | how-environment-variables-reach-a-program | published |
