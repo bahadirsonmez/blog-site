@@ -76,6 +76,7 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 - [x] How cron decides when to run a job (five time fields, day-of-month OR day-of-week; POSIX crontab, cronie, simplified)
 - [x] How environment variables reach a program (export, copy on fork, execve envp; simplified, Linux)
 - [x] How UUIDs stay unique without a central server (RFC 9562, version 4 and version 7; simplified)
+- [x] How a Bloom filter rules things out (bit array, several hashes, false positives only; NIST DADS, RocksDB wiki, Redis docs; simplified)
 
 ## Log
 
@@ -155,3 +156,4 @@ Seed topics for the daily "How it works" series. The routine picks the first unc
 | 2026-12-30 | how-cron-runs-a-job | published |
 | 2026-12-31 | how-environment-variables-reach-a-program | published |
 | 2027-01-01 | how-uuids-stay-unique | published |
+| 2027-01-02 | how-bloom-filters-rule-things-out | published |
